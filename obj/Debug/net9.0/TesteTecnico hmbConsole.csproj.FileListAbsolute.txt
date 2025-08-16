@@ -1,0 +1,14 @@
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\bin\Debug\net9.0\TesteTecnico hmbConsole.exe
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\bin\Debug\net9.0\TesteTecnico hmbConsole.deps.json
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\bin\Debug\net9.0\TesteTecnico hmbConsole.runtimeconfig.json
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\bin\Debug\net9.0\TesteTecnico hmbConsole.dll
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\bin\Debug\net9.0\TesteTecnico hmbConsole.pdb
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\obj\Debug\net9.0\TesteTecnico hmbConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\obj\Debug\net9.0\TesteTecnico hmbConsole.AssemblyInfoInputs.cache
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\obj\Debug\net9.0\TesteTecnico hmbConsole.AssemblyInfo.cs
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\obj\Debug\net9.0\TesteTecnico hmbConsole.csproj.CoreCompileInputs.cache
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\obj\Debug\net9.0\TesteTecnico hmbConsole.dll
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\obj\Debug\net9.0\refint\TesteTecnico hmbConsole.dll
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\obj\Debug\net9.0\TesteTecnico hmbConsole.pdb
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\obj\Debug\net9.0\TesteTecnico hmbConsole.genruntimeconfig.cache
+C:\Users\Danilo\Desktop\TesteTecnico hmbConsole\obj\Debug\net9.0\ref\TesteTecnico hmbConsole.dll

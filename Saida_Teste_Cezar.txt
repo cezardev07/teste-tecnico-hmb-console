@@ -1,0 +1,3 @@
+﻿Texto: Olá, Mundo!
+Quantidade de buracos: 4
+Texto sem acentos: Ola, Mundo!

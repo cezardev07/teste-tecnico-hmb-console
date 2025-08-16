@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "TesteTecnico hmbConsole/1.0.0": {
+        "runtime": {
+          "TesteTecnico hmbConsole.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TesteTecnico hmbConsole/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
