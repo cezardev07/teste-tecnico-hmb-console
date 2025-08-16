@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TesteTecnico hmbConsole")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6811717dfe64150d2b02b0e1cbb5abd9940c857f")]
 [assembly: System.Reflection.AssemblyProductAttribute("TesteTecnico hmbConsole")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TesteTecnico hmbConsole")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
